@@ -1,0 +1,29 @@
+criou um ecommerce fazendo varias vendas diariamente
+
+podem existir varias falhas  no projeto ,
+
+
+o cliente foi fazer uma compra clicou para ter uma resposta
+preciso evitar do cliente fazer dois pedido
+
+        classe pedido
+
+idPedido
+        idCliente
+valorPedido
+dataPedido
+
+
+        como fazer para evitar que o ciente seja duplicado
+
+se o pedido chegar dois
+
+condiç˜óes
+
+no intevalo de 5 minutos mesmo clientiD E MESMO VALOR O PEDIDO É DUPLICADO
+
+        METODO que vai receber uma lista de pedido
+        e retorna apenas os pedidos únicos
+
+ estudar Complexidade big o
+
